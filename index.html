@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<main class="container" role="main" aria-labelledby="titulo-login">
+    <h1 id="titulo-login">Acesso ao Sistema</h1>
+
+    <form id="form-login">
+
+        <label for="email">Email</label>
+        <input 
+            id="email" 
+            type="email" 
+            placeholder="Digite seu email"
+            required
+            aria-required="true"
+        >
+
+        <label for="senha">Senha</label>
+        <input 
+            id="senha" 
+            type="password" 
+            placeholder="Digite sua senha"
+            required
+            aria-required="true"
+        >
+
+        <button type="submit" id="btn-login">Entrar</button>
+        <button type="button" id="btn-esqueci" class="link-btn">
+            Esqueci minha senha
+        </button>
+
+        <p id="erro" aria-live="polite"></p>
+    </form>
+</main>
+
+<!-- EmailJS SDK -->
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script>
+   (function(){
+      emailjs.init('eKYiMrUaFImDqC_6f'); // sua Public Key
+   })();
+</script>
+
+<!-- Script de login e envio de email -->
+<script src="oi.js"></script>
+
+</body>
+</html>
